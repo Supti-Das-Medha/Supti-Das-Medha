@@ -15,3 +15,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <img width="1728" height="275" alt="Supti Das Medha" src="https://github.com/user-attachments/assets/7e625fc5-9fd5-42cc-9563-cb5584f758df" />
+### 🎓 About Me
+* 🎓 **CSE Student** at Bangladesh Army University of Engineering & Technology (BAUET)
+* 🎨 **Passionate about** UI/UX Design, Web Development & AI/ML
+* 🔭 **Currently working on** Mobile Apps & Intelligent Agent Systems
+* 💬 **Ask me about** Figma, React, Python, or Network Simulation
+* ⚡ **Fun Fact:** My name spelled out above uses actual satellite imagery from NASA's Landsat program! 🌌
+
+---
+
+### 📬 Connect with Me
+- 💼 [LinkedIn](https://linkedin.com)
+- 📧 [Email](mailto:your-email@example.com)
