@@ -23,7 +23,6 @@ Here are some ideas to get you started:
 ---
 ### 🔬 Research & Technical Profile
 * 🎓 **CSE Undergraduate** at Bangladesh Army University of Engineering & Technology (BAUET)
-* 🧪 **Research Interests:** Artificial Intelligence, Multi-Agent Systems, Cognitive Computing & Human-Computer Interaction (HCI)
 * 🎨 **Specializations:** UI/UX Design (Figma), Intelligent Systems Architecture & Algorithmic Modeling
 * 🔭 **Currently Researching/Developing:** Multi-Agent AI Frameworks & Smart Mobile Applications
 * 💬 **Ask me about:** AI/ML Concepts, HCI/UI Design, Python, Assembly, or Network Simulations
