@@ -23,6 +23,7 @@ Here are some ideas to get you started:
 * 🎨 **Passionate about** UI/UX Design, Web Development & AI/ML
 * 🔭 **Currently working on** Mobile Apps & Intelligent Agent Systems
 * 💬 **Ask me about** Figma, React, Python, or Network Simulation
+* 🔭 **Currently Working On:** Smart Systems & Academic Research Projects
 * ⚡ **Fun Fact:** My name spelled out above uses actual satellite imagery from NASA's Landsat program! 🌌
 
 ---
