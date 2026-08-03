@@ -14,6 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi there, I'm Supti Das Medha 👋
+
+### 🌌 My Name in NASA Landsat Imagery
 <img width="1728" height="275" alt="Supti Das Medha" src="https://github.com/user-attachments/assets/7e625fc5-9fd5-42cc-9563-cb5584f758df" />
 ### 🎓 About Me
 * 🎓 **CSE Student** at Bangladesh Army University of Engineering & Technology (BAUET)
